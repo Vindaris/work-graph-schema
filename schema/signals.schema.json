@@ -15,6 +15,16 @@
     },
     "occurredAt": { "type": "string", "format": "date-time" },
     "actorId": { "type": ["string", "null"], "description": "id of the Person who acted, when known." },
+    "hardness": {
+      "enum": ["HARD", "SOFT"],
+      "description": "HARD: a change recorded in a connected tool, such as a status change or a new KPI value. SOFT: something a person said in a meeting, a thread or an email."
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "How sure Vindaris is that the signal belongs to the linked objects. An explicit link in the source tool scores higher than a match on wording. Confidence falls as a signal ages."
+    },
     "links": {
       "type": "array",
       "description": "The objects the signal is about.",

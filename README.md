@@ -65,6 +65,14 @@ Vindaris derives every observed state and every alert from signals. Nobody write
 
 Full list of signal kinds: [`schema/signals.schema.json`](schema/signals.schema.json)
 
+## Confidence and weights
+
+Vindaris grades every signal before it counts. A status change in Jira is hard evidence. A sentence in a meeting transcript is soft evidence, and it carries a confidence between 0 and 1. Older signals count less than recent ones. A soft signal with low confidence counts only when a second, independent signal on the same item supports it.
+
+Links carry a weight, which sets how much a project or KPI counts in the progress of its goal. Links that Vindaris adds on its own carry a confidence, and a person can undo them.
+
+This repository describes the fields. The scoring values, decay rates and thresholds are part of the product and are not published here.
+
 ## Alerts
 
 An alert tells named people that an object needs attention. It carries its reasons in plain language, with the signals behind each reason and the path from the object up to the strategy it serves.

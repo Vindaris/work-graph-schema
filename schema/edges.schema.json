@@ -18,6 +18,12 @@
       "enum": ["HUMAN", "AUTO"],
       "description": "HUMAN: a person drew the link, and automation never changes it. AUTO: the Work Graph added the link from work activity, and a person can undo it."
     },
+    "confidence": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "For AUTO links: how sure Vindaris was when it added the link. Null for HUMAN links."
+    },
     "createdAt": { "type": "string", "format": "date-time" }
   },
   "$defs": {
