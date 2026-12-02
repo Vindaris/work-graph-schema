@@ -6,6 +6,7 @@ The Work Graph is the data model behind that. It connects a company's strategy t
 
 - Product: [vindaris.com](https://vindaris.com)
 - MCP server for AI agents: `https://app.vindaris.com/api/mcp` ([setup guide](https://vindaris.com/ai-agents))
+- Strategy check on this model, for AI agents: [vindaris-cli](https://github.com/Vindaris/vindaris-cli). Ask Claude to install it and it checks your own goals and work.
 
 ## The model in one picture
 
